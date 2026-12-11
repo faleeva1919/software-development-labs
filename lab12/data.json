@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "title": "Мастер и Маргарита",
+        "category": "классика",
+        "amount": 480,
+        "completed": false
+    },
+    {
+        "id": 2,
+        "title": "Python. К вершинам мастерства",
+        "category": "программирование",
+        "amount": 350,
+        "completed": true
+    },
+    {
+        "id": 3,
+        "title": "Преступление и наказание",
+        "category": "классика",
+        "amount": 672,
+        "completed": false
+    },
+    {
+        "id": 4,
+        "title": "Чистый код",
+        "category": "программирование",
+        "amount": 464,
+        "completed": true
+    },
+    {
+        "id": 5,
+        "title": "Краткая история времени",
+        "category": "научная литература",
+        "amount": 256,
+        "completed": false
+    }
+]
